@@ -9,7 +9,7 @@ public class Chaikin {
         if (pts.size() < 2) {
             return new ArrayList<>(pts);
         }
-
+        out.add(pts.get(0));
         for (int i = 0; i < pts.size() - 1; i++) {
             Point p0 = pts.get(i);
             Point p1 = pts.get(i + 1);
@@ -26,6 +26,7 @@ public class Chaikin {
             out.add(q);
             out.add(r);
         }
+        out.add(pts.get(pts.size()-1));
         return out;
     }
 
