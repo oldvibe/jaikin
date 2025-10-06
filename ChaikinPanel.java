@@ -108,7 +108,7 @@ public class ChaikinPanel extends JPanel {
 
         if (lessThanOnePoint) {
             g.setColor(Color.RED);
-            g.drawString("Please draw at least two point first!", 20, getHeight() - 20);
+            g.drawString("Please draw at least two points first!", 20, getHeight() - 20);
         }
 
         if (entered) {
