@@ -21,6 +21,10 @@ public class ChaikinPanel extends JPanel {
             @Override
             public void mouseClicked(MouseEvent e) {
                 if (!entered) {
+                    Point pt = new Point(e.getX(), e.getY());
+                    if (points.contains(pt)) { 
+                        return;
+                    }
                     points.add(new Point(e.getX(), e.getY()));
                     lessThanOnePoint = false;
                     repaint();
@@ -62,7 +66,7 @@ public class ChaikinPanel extends JPanel {
             currentStep = 0;
             repaint();
         } else if (code == KeyEvent.VK_ENTER) {
-            if (points.isEmpty()) {
+            if (points.size() < 2) {
                 lessThanOnePoint = true;
                 repaint();
                 return;
@@ -104,7 +108,7 @@ public class ChaikinPanel extends JPanel {
 
         if (lessThanOnePoint) {
             g.setColor(Color.RED);
-            g.drawString("Please draw at least one point first!", 20, getHeight() - 20);
+            g.drawString("Please draw at least two point first!", 20, getHeight() - 20);
         }
 
         if (entered) {
