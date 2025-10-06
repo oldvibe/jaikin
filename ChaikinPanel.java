@@ -55,7 +55,7 @@ public class ChaikinPanel extends JPanel {
 
         if (code == KeyEvent.VK_ESCAPE) {
             System.exit(0);
-        } else if (code == KeyEvent.VK_DELETE) {
+        } else if (code == KeyEvent.VK_SPACE) {
             points.clear();
             entered = false;
             steps.clear();
